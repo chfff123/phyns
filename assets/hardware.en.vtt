@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.170 --> 00:00:03.300
+To test reuse, the robot learns two placements separately.
+
+00:00:03.703 --> 00:00:06.251
+It puts a chip can in a basket and a fan on a plate.
+
+00:00:08.273 --> 00:00:09.629
+Now the objects change.
+
+00:00:10.490 --> 00:00:12.805
+The robot uses the basket skill for the fan,
+
+00:00:14.246 --> 00:00:16.205
+then the plate skill for the milk carton.
+
+00:00:20.860 --> 00:00:23.288
+Each instruction asked for two placements.
+
+00:00:23.720 --> 00:00:28.566
+The real robot completed both instructions without calling the vision-language model.

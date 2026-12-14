@@ -1,0 +1,157 @@
+WEBVTT
+
+00:00:04.110 --> 00:00:06.220
+L1 reuses a complete skill from memory.
+
+00:00:06.370 --> 00:00:08.660
+If no complete skill fits, L2 combines steps from different skills.
+
+00:00:08.810 --> 00:00:10.800
+L0 adjusts the grip if an object slips.
+
+00:00:10.950 --> 00:00:12.930
+L3 asks a vision-language model for help when needed.
+
+00:00:13.230 --> 00:00:15.730
+One skill puts a bowl on a plate.
+
+00:00:15.960 --> 00:00:18.080
+The other puts a moka pot on the stove.
+
+00:00:18.330 --> 00:00:20.790
+Both tasks required 0 model calls in rounds 2 and 3.
+
+00:00:21.080 --> 00:00:23.380
+L1 looks for a complete match in memory.
+
+00:00:23.530 --> 00:00:25.400
+If neither skill fits, L2 splits them into steps.
+
+00:00:25.550 --> 00:00:28.300
+L2 joins the first pickup to the second placement.
+
+00:00:28.450 --> 00:00:30.730
+The gripper is holding the bowl, ready to place it.
+
+00:00:30.980 --> 00:00:35.190
+In this trial, L1 reused the entire moka pot routine with a bowl.
+
+00:00:35.340 --> 00:00:37.380
+The robot carries the bowl to the stove and releases it.
+
+00:00:37.530 --> 00:00:39.130
+The robot succeeded on the first try with 0 API calls.
+
+00:00:39.690 --> 00:00:43.080
+After verification, the routine joins the other skills in memory.
+
+00:00:43.330 --> 00:00:49.050
+L1 can retrieve the whole routine.
+
+00:00:49.700 --> 00:00:52.300
+PhyNS had the highest success rate on both benchmarks.
+
+00:00:52.400 --> 00:00:54.580
+PhyNS also reached the goal fastest on average.
+
+00:00:54.680 --> 00:00:56.900
+CaP-Agent0 had the lowest estimated API cost.
+
+00:00:57.233 --> 00:00:59.713
+All four methods completed 30 of 30 trials.
+
+00:00:59.783 --> 00:01:02.283
+With source memory alone, PhyNS used 12 calls ($1.77).
+
+00:01:02.373 --> 00:01:04.583
+With target semantics, PhyNS used 0 calls ($0.00).
+
+00:01:05.093 --> 00:01:08.427
+In simulation, the robot learns to put a soup can in a basket.
+
+00:01:08.890 --> 00:01:11.644
+On hardware, it reuses that skill with a milk carton.
+
+00:01:13.573 --> 00:01:17.084
+In simulation, the gripper slides a book into a storage rack.
+
+00:01:17.290 --> 00:01:20.497
+On hardware, the robot guides a peg into its socket.
+
+00:01:21.320 --> 00:01:24.450
+To test reuse, the robot learns two placements separately.
+
+00:01:24.853 --> 00:01:27.401
+It puts a chip can in a basket and a fan on a plate.
+
+00:01:29.423 --> 00:01:30.779
+Now the objects change.
+
+00:01:31.640 --> 00:01:33.955
+The robot uses the basket skill for the fan,
+
+00:01:35.396 --> 00:01:37.355
+then the plate skill for the milk carton.
+
+00:01:42.010 --> 00:01:44.438
+Each instruction asked for two placements.
+
+00:01:44.870 --> 00:01:49.716
+The real robot completed both instructions without calling the vision-language model.
+
+00:01:50.090 --> 00:01:53.200
+The next task starts with a bowl placement from simulation.
+
+00:01:53.646 --> 00:01:56.098
+The closing skill comes from the real robot.
+
+00:01:56.353 --> 00:01:58.992
+To put the fan away, the robot recalls the drawer placement.
+
+00:01:59.413 --> 00:02:00.619
+It picks up the fan,
+
+00:02:01.820 --> 00:02:04.197
+lowers it into the drawer, and releases it.
+
+00:02:06.890 --> 00:02:10.874
+Once placement is complete, the local controller calls the closing skill.
+
+00:02:13.016 --> 00:02:14.762
+The arm pushes the drawer shut.
+
+00:02:17.983 --> 00:02:21.173
+The still frame represents 1 minute and 38 seconds of inference.
+
+00:02:21.333 --> 00:02:24.183
+Astra directly controls the arm on the left.
+
+00:02:24.563 --> 00:02:28.233
+The PhyNS arm reaches for the drawer.
+
+00:02:28.653 --> 00:02:32.983
+PhyNS pushes the drawer shut. The drawer on the left remains open.
+
+00:02:33.900 --> 00:02:37.400
+The next task is to put the can of chips in the basket.
+
+00:02:40.130 --> 00:02:42.800
+PhyNS grasps the can and lifts it.
+
+00:02:43.650 --> 00:02:46.580
+PhyNS releases the can into the basket.
+
+00:02:47.750 --> 00:02:51.670
+The third task is to put the milk carton on the plate.
+
+00:02:52.250 --> 00:02:55.690
+PhyNS reaches for the carton and lifts it.
+
+00:02:56.600 --> 00:02:59.300
+It sets the carton upright on the plate.
+
+00:02:59.400 --> 00:03:02.220
+The arm under direct control is still at its starting position.
+
+00:03:03.010 --> 00:03:09.743
+The Physical Nervous System grows by turning verified combinations of subskills into reusable skills.
